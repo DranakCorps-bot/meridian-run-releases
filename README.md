@@ -2,9 +2,9 @@
 
 **[Download MeridianRun-Setup.exe for Windows](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest/download/MeridianRun-Setup.exe)** · [Release notes](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest)
 
-Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Build 2 includes **37 racers and 3 patrol cars**, 9 original circuits, 20 paint presets and custom RGB paint. Play solo or invite up to three friends on separate PCs.
+Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Build 3 includes **37 racers and 3 patrol cars**, 9 original circuits, 20 paint presets and custom RGB paint. Play solo or invite up to three friends on separate PCs.
 
-**Already installed?** Close the game and open **Meridian Run** from the Start menu. Look for **BUILD 002** on the title screen. All drivers in a room need the same build.
+**Already installed?** Close the game and open **Meridian Run** from the Start menu. Builds 1 and 2 may show their former update window once while upgrading. From **BUILD 003** the game itself checks for newer signed builds every time you open it. It applies a new build and takes you to the main menu automatically. All drivers in a room need the same build.
 
 ![Model S Plaid on Lumen Bay, captured in Build 2](shots/model-s-lumen-bay.jpg)
 
@@ -30,7 +30,7 @@ The eight EVs have motor sounds and regenerative braking. Ease off the accelerat
 Use Windows 10 or 11 x64, .NET Framework 4.8 and a graphics driver with OpenGL 3.3 or newer. A dedicated graphics card is recommended. This is an early playable build with procedurally generated 3D cars and scenery.
 
 1. Download the setup EXE above. Choose **Install** and then **Play now**. The setup file is unsigned, so Windows may show a publisher warning. Keep Windows security protections enabled.
-2. Open **Meridian Run** from the Start menu for subsequent sessions. The launcher checks for signed updates on startup and can play the installed build offline. Only the setup download is needed.
+2. Open **Meridian Run** from the Start menu for subsequent sessions. No separate launcher or Play button is needed. If the update service is unavailable, the installed build works offline.
 3. Choose **Race** and then **Start engine** to drive. Visit **Garage** to choose a vehicle and **Controls & settings** to edit your driver name, volume or units.
 
 ## Play with friends
@@ -92,6 +92,6 @@ These captures use the same car, camera, weather and elapsed race time in each b
 
 ## Privacy
 
-Player preferences and personal bests are stored on the PC. The room service forwards the chosen driver name, car, settings, driving inputs and race state between connected clients. Use a nickname and share invitations only with the intended players. A room does not keep a permanent player database. The launcher contacts GitHub to check for updates.
+Player preferences and personal bests are stored on the PC. The room service forwards the chosen driver name, car, settings, driving inputs and race state between connected clients. Use a nickname and share invitations only with the intended players. A room does not keep a permanent player database. The game contacts GitHub to check for updates.
 
 Uninstall from **Windows Settings → Apps → Installed apps → Meridian Run**. The local profile remains available if you reinstall.

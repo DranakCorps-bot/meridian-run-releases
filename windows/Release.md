@@ -1,18 +1,18 @@
-## New scenery and 18 more cars
+## Open the game to update
 
-**[Download MeridianRun-Setup.exe](https://github.com/DranakCorps-bot/meridian-run-releases/releases/download/v1.0.2/MeridianRun-Setup.exe)** for a new installation on Windows 10 or 11 x64. If you already have the game, close it and open **Meridian Run** from the Start menu. Confirm **BUILD 002** on the home screen. Everyone in an internet room needs the same version.
+**Already installed?** Close the game and open **Meridian Run** from the Windows Start menu. Builds 1 and 2 may briefly show the old update screen one last time. Confirm **BUILD 003** in the main menu.
 
-- Drive any of 40 vehicles. Four Tesla models, the Rimac Nevera R, Ferrari F80 and Koenigsegg Jesko are among the 18 additions. Use Page Up / Page Down or LB / RB to change collections in the garage.
-- Try a night race in the rain on Lumen Bay. Watch light from the cars and bridge lamps reflect across the worn asphalt. The waterfront now has a ferry terminal, glass towers, shops and illuminated interiors.
-- Try Breakwater or Ember Cut at golden hour. The nine routes have new terrain, vegetation, signs, road structures, cloud layers and distant shadows.
-- The eight EVs have distinct motor sounds and regenerative braking. Their dial shows D in drive and REGEN during energy recovery.
+**New installation?** Download [MeridianRun-Setup.exe](https://github.com/DranakCorps-bot/meridian-run-releases/releases/download/v1.0.3/MeridianRun-Setup.exe) for Windows 10 or 11 x64. Run setup once. Windows may warn about an unsigned publisher.
 
-[See the track gallery and matching views from Builds 1 and 2](https://github.com/DranakCorps-bot/meridian-run-releases/tree/v1.0.2#track-gallery).
+- The existing shortcut now runs the game directly. There is no separate launcher screen.
+- On every startup the game checks the latest signed release, applies a newer build automatically and continues to the menu. A current build only checks the small manifest.
+- You can keep playing offline when updates are unavailable. An interrupted or invalid download leaves the existing game intact.
+- This update includes all 40 vehicles and the nine rebuilt environments. For online play, everyone in the room needs the same build.
 
-![Ferrari F80 on Ember Cut](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.2/shots/f80-ember-cut.jpg)
+[View the garage, track gallery and matching Build 1 and 2 screenshots](https://github.com/DranakCorps-bot/meridian-run-releases#track-gallery).
 
-This early build uses procedural 3D models, synthesized sounds and arcade performance estimates. A dedicated GPU is recommended. The Windows installer is unsigned and may trigger a publisher warning. The launcher verifies a signed update manifest. Only the setup EXE is needed for installation.
+![Model S Plaid in the rain on Lumen Bay](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.3/shots/model-s-lumen-bay.jpg)
 
 **Installer SHA-256**
 
-`0545d7a1fd498a99673e7453e9be1370438dcc9ebcbb66b5ebf5d96681736f61`
+`275dcb31f2684eccb35fb29ce4d9aa7853ca00d11cc9262054f95061abc9b2a2`

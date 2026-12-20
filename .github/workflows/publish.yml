@@ -42,3 +42,47 @@ jobs:
             curl --silent --show-error --fail --location --retry 5 --retry-delay 3 --retry-all-errors -o "$RUNNER_TEMP/$name" "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/$name"
             cmp "$RUNNER_TEMP/$name" "$name"
           done
+  check-windows-update:
+    needs: publish
+    runs-on: windows-latest
+    permissions:
+      contents: read
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run the Windows game's update check against the live release
+        shell: powershell
+        working-directory: windows
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = Join-Path $env:RUNNER_TEMP ("Meridian-Verify-" + [guid]::NewGuid().ToString('N'))
+          $build = [int](Get-Content -LiteralPath build.txt -Raw)
+          $assembly = [Reflection.Assembly]::Load([IO.File]::ReadAllBytes((Resolve-Path MeridianGame.exe).Path))
+          if ($assembly.GetName().Version.Build -ne $build) { throw 'Embedded version mismatch' }
+          $type = $assembly.GetType('Meridian.Setup.Store',$true)
+          $flags = [Reflection.BindingFlags]'Instance,NonPublic'
+          $store = $type.GetConstructors($flags)[0].Invoke([object[]]@($root.ToString()))
+          $download = $type.GetMethod('Download',[Reflection.BindingFlags]'Static,NonPublic')
+          $fetch = [Delegate]::CreateDelegate([Func[string,int,byte[]]],$download)
+          $report = [Action[string]]{param($note) Write-Host $note}
+          $select = $type.GetMethod('SelectForPlay',$flags)
+          $selected = $select.Invoke($store,@($fetch,$report,($build-1)))
+          if ($selected -ne $build) { throw 'Game did not select the signed update' }
+          $path = $type.GetMethod('GamePath',$flags).Invoke($store,@($selected))
+          if ((Get-FileHash $path).Hash -ne (Get-FileHash MeridianGame.exe).Hash) { throw 'Updated game differs' }
+          Write-Host "PASS live update from GitHub applied by the game, build $build"
+          $script:requests = 0
+          $script:responses = 0
+          $check = [Func[string,int,byte[]]]{
+              param($name,$limit)
+              $script:requests++
+              if ($name -ne 'MeridianRun.update') { throw 'Unexpected repeat download' }
+              $record = $fetch.Invoke($name,$limit)
+              $script:responses++
+              return ,$record
+          }
+          $again = $select.Invoke($store,@($check,$report,$build))
+          if ($again -ne $build -or $script:requests -ne 1 -or $script:responses -ne 1) { throw 'Same-build check failed' }
+          Write-Host 'PASS current game kept after a manifest-only check'
