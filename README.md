@@ -2,13 +2,15 @@
 
 **[Download MeridianRun-Setup.exe for Windows](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest/download/MeridianRun-Setup.exe)** · [Release notes](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest)
 
-Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Build 3 includes **37 racers and 3 patrol cars**, 9 original circuits, 20 paint presets and custom RGB paint. Play solo or invite up to three friends on separate PCs.
+Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Build 4 includes **37 racers and 3 patrol cars**, 9 original circuits, 20 paint presets and custom RGB paint. Play solo or invite up to three friends on separate PCs.
 
 **Already installed?** Close the game and open **Meridian Run** from the Start menu. Builds 1 and 2 may show their former update window once while upgrading. From **BUILD 003** the game itself checks for newer signed builds every time you open it. It applies a new build and takes you to the main menu automatically. All drivers in a room need the same build.
 
-![Model S Plaid on Lumen Bay, captured in Build 2](shots/model-s-lumen-bay.jpg)
+**Build 4 fixes a race crash** that could show “Out of memory” as the tachometer reached the red zone. It also revises all 18 modern cars and adds a full-screen inspection view.
 
-## The new garage
+![Jesko racing at Breakwater in the rain, captured in Build 4](shots/jesko-wet.jpg)
+
+## Garage
 
 Press **Page Up / Page Down** or **LB / RB** in the garage to change collections. Use left and right to choose a car. You can also click the tabs.
 
@@ -24,6 +26,30 @@ The eight EVs have motor sounds and regenerative braking. Ease off the accelerat
 | Electric | Hypercars |
 | --- | --- |
 | ![Tesla Model S Plaid](shots/tesla-model-s.jpg) | ![Koenigsegg Jesko](shots/jesko.jpg) |
+
+## Inspect the cars
+
+In the garage, press **F** or **X on the controller** to hide the menus. Drag or use the right stick to turn and tilt the car. Zoom with the mouse wheel or triggers. Keyboard controls are Q and E to rotate, up and down to tilt, W and S to zoom and left and right to switch cars. Esc or B returns to the garage.
+
+All 18 views below were captured from the Windows game in inspection mode. Select any image to see it at full size.
+
+| Model 3 Performance | Model S Plaid | Model Y Performance |
+| --- | --- | --- |
+| ![Model 3 Performance](shots/studio-tesla-model-3.jpg) | ![Model S Plaid](shots/studio-tesla-model-s.jpg) | ![Model Y Performance](shots/studio-tesla-model-y.jpg) |
+| **Model X Plaid** | **Taycan Turbo GT** | **Air Sapphire** |
+| ![Model X Plaid](shots/studio-tesla-model-x.jpg) | ![Taycan Turbo GT](shots/studio-taycan.jpg) | ![Air Sapphire](shots/studio-lucid.jpg) |
+| **Ioniq 5 N** | **Nevera R** | **Tourbillon** |
+| ![Ioniq 5 N](shots/studio-ioniq.jpg) | ![Nevera R](shots/studio-nevera.jpg) | ![Tourbillon](shots/studio-tourbillon.jpg) |
+| **Jesko** | **P1** | **Revuelto** |
+| ![Jesko](shots/studio-jesko.jpg) | ![P1](shots/studio-p1.jpg) | ![Revuelto](shots/studio-revuelto.jpg) |
+| **F80** | **Mustang Dark Horse** | **Corvette Z06** |
+| ![F80](shots/studio-f80.jpg) | ![Mustang Dark Horse](shots/studio-dark-horse.jpg) | ![Corvette Z06](shots/studio-z06.jpg) |
+| **911 GT3 RS** | **GT-R Nismo** | **R8 V10** |
+| ![911 GT3 RS](shots/studio-gt3-rs.jpg) | ![GT-R Nismo](shots/studio-gt-r.jpg) | ![R8 V10](shots/studio-r8.jpg) |
+
+| Model 3 Performance from behind | Jesko from behind |
+| --- | --- |
+| ![Model 3 rear detail](shots/model-3-rear.jpg) | ![Jesko rear detail](shots/jesko-rear.jpg) |
 
 ## Get on the grid
 
@@ -62,14 +88,12 @@ Captured in the Windows build with the standard chase camera. Click any view to 
 | **Palm Circuit** | **Black Tide** | **Sky Array** |
 | ![Palm Circuit](shots/palm-circuit.jpg) | ![Black Tide](shots/black-tide.jpg) | ![Sky Array](shots/sky-array.jpg) |
 
-## Compare the scenery
+## Compare the cars
 
-These captures use the same car, camera, weather and elapsed race time in each build.
-
-| Build 1 | Build 2 |
+| Earlier garage | Build 4 garage |
 | --- | --- |
-| ![Lumen Bay in Build 1](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.1/shots/lumen-bay.jpg) | ![Lumen Bay in Build 2](shots/lumen-bay.jpg) |
-| ![Copperpine in Build 1](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.1/shots/copperpine.jpg) | ![Copperpine in Build 2](shots/copperpine.jpg) |
+| ![Jesko in the previous release](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.3/shots/jesko.jpg) | ![Revised Jesko](shots/jesko.jpg) |
+| ![Model S in the previous release](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.3/shots/tesla-model-s.jpg) | ![Revised Model S](shots/tesla-model-s.jpg) |
 
 ## Controls
 
@@ -92,6 +116,6 @@ These captures use the same car, camera, weather and elapsed race time in each b
 
 ## Privacy
 
-Player preferences and personal bests are stored on the PC. The room service forwards the chosen driver name, car, settings, driving inputs and race state between connected clients. Use a nickname and share invitations only with the intended players. A room does not keep a permanent player database. The game contacts GitHub to check for updates.
+Player preferences and personal bests are stored on the PC. The room service forwards the chosen driver name, car, settings, driving inputs and race state between connected clients. Use a nickname and share invitations only with the intended players. A room does not keep a permanent player database. The game contacts GitHub to check for updates. If the main game loop fails, the latest diagnostic is saved locally in `%LOCALAPPDATA%\MeridianRun\Profile\last-error.log`.
 
 Uninstall from **Windows Settings → Apps → Installed apps → Meridian Run**. The local profile remains available if you reinstall.

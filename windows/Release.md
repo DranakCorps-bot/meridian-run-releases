@@ -1,18 +1,20 @@
-## Open the game to update
+## Race stability and revised cars
 
-**Already installed?** Close the game and open **Meridian Run** from the Windows Start menu. Builds 1 and 2 may briefly show the old update screen one last time. Confirm **BUILD 003** in the main menu.
+Close the game and open **Meridian Run** from the Windows Start menu. Look for **BUILD 004** in the upper right. The game automatically checks for updates on startup. Drivers in the same room need the same build.
 
-**New installation?** Download [MeridianRun-Setup.exe](https://github.com/DranakCorps-bot/meridian-run-releases/releases/download/v1.0.3/MeridianRun-Setup.exe) for Windows 10 or 11 x64. Run setup once. Windows may warn about an unsigned publisher.
+For a new installation use [MeridianRun-Setup.exe](https://github.com/DranakCorps-bot/meridian-run-releases/releases/download/v1.0.4/MeridianRun-Setup.exe) on Windows 10 or 11 x64. The game verifies signed update metadata. Windows may show an unsigned publisher warning for setup.
 
-- The existing shortcut now runs the game directly. There is no separate launcher screen.
-- On every startup the game checks the latest signed release, applies a newer build automatically and continues to the menu. A current build only checks the small manifest.
-- You can keep playing offline when updates are unavailable. An interrupted or invalid download leaves the existing game intact.
-- This update includes all 40 vehicles and the nine rebuilt environments. For online play, everyone in the room needs the same build.
+- Fixed a crash where drawing the tachometer near the red zone could produce a Windows “Out of memory” error. All 2,501 targeted gauge tests passed. A scripted Jesko race completed two full laps at Breakwater in daylight rain.
+- Reduced temporary memory use when loading large tracks. If another error reaches the main loop, diagnostic details are saved locally in `%LOCALAPPDATA%\MeridianRun\Profile\last-error.log`.
+- Revised all 18 modern cars using real vehicle photos as references. Updated the bodywork, glass, lamps, wheels, brakes, cooling openings and rear details. The models remain original in-game approximations.
+- Press **F** or controller **X** in the garage for a full-screen view. Drag to rotate and tilt, and scroll to zoom. On a controller use the right stick and triggers. Press Esc or B to return.
 
-[View the garage, track gallery and matching Build 1 and 2 screenshots](https://github.com/DranakCorps-bot/meridian-run-releases#track-gallery).
+[View the 18-car gallery](https://github.com/DranakCorps-bot/meridian-run-releases/tree/v1.0.4#inspect-the-cars) · [Compare the old and new garage](https://github.com/DranakCorps-bot/meridian-run-releases/tree/v1.0.4#compare-the-cars)
 
-![Model S Plaid in the rain on Lumen Bay](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.3/shots/model-s-lumen-bay.jpg)
+![Koenigsegg Jesko in Build 4 inspection mode](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.4/shots/studio-jesko.jpg)
+
+![Rainy Breakwater race in Build 4](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.4/shots/jesko-wet.jpg)
 
 **Installer SHA-256**
 
-`275dcb31f2684eccb35fb29ce4d9aa7853ca00d11cc9262054f95061abc9b2a2`
+`6e239fc03242ed694b339e9f3059db115ec40cda563d898b957210fb3a5dfe73`
