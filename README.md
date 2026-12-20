@@ -2,9 +2,28 @@
 
 **[Download MeridianRun-Setup.exe for Windows](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest/download/MeridianRun-Setup.exe)** · [Release notes](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest)
 
-Race a 1990s-inspired sports car across a rain-slick city bridge, through autumn forests or over a mountain pass. Choose from 19 racers and 3 patrol cars, 9 original circuits, 20 paint presets and custom RGB paint. Play solo or invite up to three friends on separate PCs.
+Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Build 2 includes **37 racers and 3 patrol cars**, 9 original circuits, 20 paint presets and custom RGB paint. Play solo or invite up to three friends on separate PCs.
 
-![Lumen Bay in the rain, captured in the Windows game](shots/lumen-bay.jpg)
+**Already installed?** Close the game and open **Meridian Run** from the Start menu. Look for **BUILD 002** on the title screen. All drivers in a room need the same build.
+
+![Model S Plaid on Lumen Bay, captured in Build 2](shots/model-s-lumen-bay.jpg)
+
+## The new garage
+
+Press **Page Up / Page Down** or **LB / RB** in the garage to change collections. Use left and right to choose a car. You can also click the tabs.
+
+| Collection | Vehicles |
+| --- | --- |
+| Classics | All 19 original racers and 3 patrol variants |
+| Electric | Tesla Model 3 Performance, Model S Plaid, Model Y Performance and Model X Plaid, Porsche Taycan Turbo GT, Lucid Air Sapphire, Hyundai Ioniq 5 N and Rimac Nevera R |
+| Hypercars | Bugatti Tourbillon, Koenigsegg Jesko, McLaren P1, Lamborghini Revuelto and Ferrari F80 |
+| Sport | Ford Mustang Dark Horse, Chevrolet Corvette Z06, Porsche 911 GT3 RS, Nissan GT-R Nismo and Audi R8 V10 |
+
+The eight EVs have motor sounds and regenerative braking. Ease off the accelerator at speed to see **REGEN** on the dial. Car shapes, sounds and performance are in-game approximations. Vehicle names identify their real-world inspirations. The manufacturers have no affiliation with this game.
+
+| Electric | Hypercars |
+| --- | --- |
+| ![Tesla Model S Plaid](shots/tesla-model-s.jpg) | ![Koenigsegg Jesko](shots/jesko.jpg) |
 
 ## Get on the grid
 
@@ -31,7 +50,26 @@ Choose **Multiplayer → Internet**. The host picks the event in **Race setup**,
 
 Select 1, 2, 4 or 8 laps, dry conditions or rain, daylight, golden hour or night. Each route also supports reversed and mirrored layouts. Patrol liveries are fixed. The host's event decides which side everyone drives for.
 
-![Copperpine at golden hour](shots/copperpine.jpg)
+## Track gallery
+
+Captured in the Windows build with the standard chase camera. Click any view to see the full image.
+
+| Lumen Bay | Copperpine | Ember Cut |
+| --- | --- | --- |
+| ![Lumen Bay](shots/lumen-bay.jpg) | ![Copperpine](shots/copperpine.jpg) | ![Ember Cut](shots/ember-cut.jpg) |
+| **Breakwater** | **Glacier Pass** | **Val d'Oro** |
+| ![Breakwater](shots/breakwater.jpg) | ![Glacier Pass](shots/glacier-pass.jpg) | ![Val d'Oro](shots/val-d-oro.jpg) |
+| **Palm Circuit** | **Black Tide** | **Sky Array** |
+| ![Palm Circuit](shots/palm-circuit.jpg) | ![Black Tide](shots/black-tide.jpg) | ![Sky Array](shots/sky-array.jpg) |
+
+## Compare the scenery
+
+These captures use the same car, camera, weather and elapsed race time in each build.
+
+| Build 1 | Build 2 |
+| --- | --- |
+| ![Lumen Bay in Build 1](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.1/shots/lumen-bay.jpg) | ![Lumen Bay in Build 2](shots/lumen-bay.jpg) |
+| ![Copperpine in Build 1](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.1/shots/copperpine.jpg) | ![Copperpine in Build 2](shots/copperpine.jpg) |
 
 ## Controls
 
@@ -46,10 +84,11 @@ Select 1, 2, 4 or 8 laps, dry conditions or rain, daylight, golden hour or night
 | Look back | B | LB |
 | Navigate and select | Arrows and Enter | D-pad and A |
 | Back or pause | Esc | B or Menu |
+| Change collection in garage | Page Up / Page Down | LB / RB |
 | Rotate car in garage | Q / E or drag | Right stick |
 | Fullscreen | F11 | Keyboard shortcut |
 
-![Vehicle and paint selection in the garage](shots/garage.jpg)
+![Jesko at Breakwater in the golden hour](shots/jesko-breakwater.jpg)
 
 ## Privacy
 
