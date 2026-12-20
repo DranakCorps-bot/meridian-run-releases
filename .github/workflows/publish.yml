@@ -1,0 +1,44 @@
+name: Publish verified Windows release
+on:
+  push:
+    branches: [main]
+    paths: ['windows/build.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: windows-release
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the Windows payload against its release checksums
+        working-directory: windows
+        run: |
+          set -euo pipefail
+          sha256sum --check --strict sums.sha256
+          build=$(cat build.txt)
+          [[ "$build" =~ ^[1-9][0-9]*$ ]]
+          awk -F'|' -v build="$build" -v repo="$GITHUB_REPOSITORY" 'NR==1 {exit !($1=="MR1" && $2==repo && $3==build)}' MeridianRun.update
+          test "$(openssl dgst -sha256 -binary MeridianGame.exe | base64)" = "$(head -n1 MeridianRun.update | cut -d'|' -f5)"
+      - name: Attach the three assets before making the build latest
+        working-directory: windows
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          build=$(cat build.txt)
+          tag="v1.0.$build"
+          gh release create "$tag" --target "$GITHUB_SHA" --draft --title "Meridian Run • Build $build for Windows" --notes-file Release.md MeridianRun-Setup.exe MeridianRun.update MeridianGame.exe
+          gh release edit "$tag" --draft=false --latest
+      - name: Verify public download URLs and compare all three files
+        working-directory: windows
+        run: |
+          set -euo pipefail
+          for name in MeridianRun-Setup.exe MeridianRun.update MeridianGame.exe; do
+            curl --silent --show-error --fail --location --retry 5 --retry-delay 3 --retry-all-errors -o "$RUNNER_TEMP/$name" "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/$name"
+            cmp "$RUNNER_TEMP/$name" "$name"
+          done
