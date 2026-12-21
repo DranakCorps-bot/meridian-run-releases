@@ -1,12 +1,24 @@
 # Meridian Run
 
-**[Download MeridianRun-Setup.exe for Windows](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest/download/MeridianRun-Setup.exe)** · [Release notes](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest)
+**[Download MeridianRun-Windows.zip](https://github.com/DranakCorps-bot/meridian-run-releases/raw/main/portable/MeridianRun-Windows.zip)** · [Portable release notes](portable/Release.md) · [Checksums](portable/sums.sha256)
 
-Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Explore Central Texas in free drive. Build 6 includes **37 racers and 3 patrol cars**, 29 original circuits, 20 paint presets and a custom color picker. Play solo or invite up to three friends on separate PCs.
+Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Build 7 includes **37 racers and 3 patrol cars**, 29 original circuits, 20 paint presets and a custom color picker. Play solo or invite up to three friends on separate PCs.
 
-**Already installed?** Close the game and open **Meridian Run** from the Start menu. Builds 1 and 2 may show their former update window once while upgrading. From **BUILD 003** the game itself checks for newer signed builds every time you open it. It applies a new build and takes you to the main menu automatically. All drivers in a room need the same build.
+**Extract the ZIP first.** Open **MeridianGame.exe** from the extracted folder. Look for **BUILD 007** in the upper-right corner. For multiplayer, everyone should use a copy of this same ZIP. A previous installer shortcut can still open an older build.
 
-## Build 6
+## Build 7
+
+**Just your friends.** From **Multiplayer → Race setup**, choose **Circuit race** or **Elimination**. Set **Opponents** to **Humans only**, select **Save event**, then **Host race**. With two to four players, nobody else fills the grid. Switch to **Same car** or **Mixed class** for a full field.
+
+In Elimination, two players race to the finish. Three players face a cut halfway through the race, then the final sprint. With four, the first cuts come at one third and two thirds of the race. Time trial always runs without AI. Escape and Intercept keep the cars needed for a chase.
+
+**Twenty redesigned World Tour courses.** Try the switchbacks above a Norwegian fjord, the cedar ravines of Kyoto or the long straights through the desert near Dubai. The route preview now includes an elevation profile. Tour times start fresh on the new layouts. Records on the original nine tracks carry over.
+
+**Explore** is still available for all 29 circuits. The experimental open-world mode has been retired.
+
+[Compare all 20 course maps and elevation profiles](#world-tour)
+
+## Racing
 
 **Start with a level grid.** Pick your car in the garage. In **Race setup → AI vehicles**, the default **Same car** gives opponents the same model in different paints. Switch to **Mixed class** for variety. Online, racers controlled by the game match the host. Other players can bring their own cars, and patrols keep their assigned roles.
 
@@ -14,9 +26,7 @@ AI drivers ease into the throttle and wait before using boost. They can move to 
 
 **Make it your plate.** Choose **Garage → Driver name**, type up to 16 characters and press Enter. Longer names wrap to two lines. The name is also visible to other players in a room.
 
-| Race setup | License plate |
-| --- | --- |
-| ![Race setup](shots/setup.jpg) | ![License plate](shots/plate.jpg) |
+![Custom plate](shots/plate.jpg)
 
 **Watch the field finish.** The standings show the progress of drivers still on track and record each time at the finish line. Solo play runs the rest of the race at 3× speed. Online races continue in real time. Trailing human players get 30 seconds after the first human finisher. A stalled car can receive a DNF.
 
@@ -24,36 +34,7 @@ AI drivers ease into the throttle and wait before using boost. They can move to 
 | --- | --- |
 | ![Live standings](shots/live.jpg) | ![All eight times](shots/results.jpg) |
 
-**Explore any course.** Choose **Explore** on the main menu to drive without opponents or a lap limit. Use F or controller X to browse all 29 courses from setup. H or View toggles the display in Explore. Drive across open verges in both Race and Explore. The tires lose grip on grass. Circuit driving follows the direction of the course and has outer barriers. Try Central Texas for free steering across a larger map.
-
-| Course browser | Open verge |
-| --- | --- |
-| ![Course browser](shots/tour.jpg) | ![Open verge](shots/grass.jpg) |
-
-## Central Texas free drive
-
-Select **Central Texas** on the home screen. **Pflugerville** starts in Highland Park on Mammoth Cave Boulevard near Craters of the Moon Boulevard. Change the city for UT Austin near Speedway and 21st Street, Round Rock on West Main Street or **Stone Hill** in front of Super Target. Choose a car, light and weather, then select **Start drive**.
-
-- Press **M** or **View** to pause on the map. Choose a landmark with the arrows or D-pad. Use **Enter** or **A** to trace a cyan route, or click the landmark. Pick the same destination again to clear it. Distances on the list are straight-line measurements.
-- Use the mouse, **Q / E** and **Page Up / Page Down**, or the right stick to look around. Hold the brake at a stop to reverse. **R** or **RB** puts you back on the road. Pause to respawn or change city.
-- This experimental solo mode uses real road centerlines and names from the U.S. Census Bureau's [2025 TIGER/Line All Roads files](https://www.census.gov/cgi-bin/geo/shapefiles/index.php?year=2025&layergroup=Roads) for Travis and Williamson counties. The map is a cropped area around the four starts, stored offline. UT Tower, DKR Stadium, the Capitol, water towers and skyline buildings are modeled approximations. The northern districts use 156,066 oriented building envelopes derived from [Microsoft Global ML Building Footprints](https://github.com/microsoft/GlobalMLBuildingFootprints) under [CDLA Permissive 2.0](windows/CDLA-Permissive-2.0.txt). Roofs, facades, trees, road widths and landscaping are estimates.
-- The authored locations include [Stone Hill Town Center](https://www.stonehilltowncenter.com/) and its [site plan](https://www.pfdevelopment.com/media/userfiles/subsite_21/files/Resource/PropertyListings/Stone_Hill_Town_Center.pdf), historic Pflugerville, Pflugerville High School, [downtown Round Rock](https://www.roundrocktexas.gov/wp-content/uploads/2023/11/2023-Historic-Downtown-Walking-Guide.pdf) and [Round Rock Donuts](https://roundrockdonuts.com/general-faq). The 3D geometry approximates these sites and includes inferred features. No street imagery is bundled. A camera-relative sky keeps cloud directions stable as you travel. Streets are flat and bidirectional in the game. Interchanges, access restrictions, elevations and traffic are simplified or omitted. Use this map for play only.
-
-| Stone Hill Town Center | Cinemark | Storefronts |
-| --- | --- | --- |
-| ![Stone Hill Town Center](shots/stone-hill.jpg) | ![Cinemark](shots/cinemark.jpg) | ![Storefronts](shots/shops.jpg) |
-
-| Pflugerville | Pflugerville High | Round Rock Donuts |
-| --- | --- | --- |
-| ![Pflugerville](shots/pflugerville.jpg) | ![Pflugerville High](shots/school.jpg) | ![Round Rock Donuts](shots/donuts.jpg) |
-
-| Highland Park | UT Austin |
-| --- | --- |
-| ![Mammoth Cave Boulevard](shots/highland-park.jpg) | ![Looking towards the UT Tower](shots/ut-tower.jpg) |
-| **Round Rock** | **Highland Park map** |
-| ![West Main Street](shots/round-rock.jpg) | ![Highland Park map with navigation](shots/map.jpg) |
-| **Austin** | **Campus** |
-| ![DKR Stadium](shots/dkr.jpg) | ![Speedway at 21st](shots/speedway.jpg) |
+**Explore any course.** Choose **Explore** on the main menu to drive without opponents or a lap limit. Use F or controller X to browse all 29 courses from setup. H or View toggles the display in Explore. Drive across open verges in both Race and Explore. The tires lose grip on grass. Circuit driving follows the direction of the course and has outer barriers.
 
 ## Contact and paint
 
@@ -111,30 +92,30 @@ All 18 views below were captured from the Windows game in inspection mode. Selec
 
 Use Windows 10 or 11 x64, .NET Framework 4.8 and a graphics driver with OpenGL 3.3 or newer. A dedicated graphics card is recommended. This is an early playable build with procedurally generated 3D cars and scenery.
 
-1. Download the setup EXE above. Choose **Install** and then **Play now**. The setup file is unsigned, so Windows may show a publisher warning. Keep Windows security protections enabled.
-2. Open **Meridian Run** from the Start menu for subsequent sessions. No separate launcher or Play button is needed. If the update service is unavailable, the installed build works offline.
+1. Download the ZIP above. In File Explorer choose **Extract All** and open the resulting folder. The executable has no Windows publisher certificate.
+2. Run **MeridianGame.exe** directly. For a newer portable release, close the game and download the current ZIP from this page. Existing profile settings and personal bests live separately from the executable.
 3. Choose **Race** and then **Start engine** to drive. Visit **Garage** to choose a vehicle and **Controls & settings** to edit your driver name, volume or units.
 
 ## Play with friends
 
-Choose **Multiplayer → Internet**. The host picks the event in **Race setup**, chooses **Host race** and shares the code privately. F3 copies it. Other drivers enter the code and select **Join race**. Start with two to four drivers on matching game builds. A keyboard is required for typing or pasting the code. **Direct IP** also works on trusted networks with TCP 49172. Online races keep moving when a menu opens. If the host leaves, the room closes.
+In **Multiplayer**, set **Connection** to **Internet**. The host picks the event in **Race setup**, chooses **Host race** and shares the code privately. F3 copies it. Other drivers enter the code and select **Join race**. Start with two to four drivers on matching game builds. A keyboard is required for typing or pasting the code. **Direct IP** also works on trusted networks with TCP 49172. Online races keep moving when a menu opens. If the host leaves, the room closes.
 
 ## Events
 
 | Event | Objective |
 | --- | --- |
-| Circuit race | Finish ahead of seven rivals. |
+| Circuit race | Finish first against your friends or a full grid. |
 | Time trial | Set your best time without AI traffic. |
 | Escape | Evade patrols, break locks with boost and outrun rivals. |
 | Intercept | Close to within 12 metres of a target and hold Shift or A alongside or behind it for 1.5 seconds. Stop all four before one escapes. |
-| Elimination | Stay out of last place at each of seven cutoffs. |
+| Elimination | Stay ahead of the last car at each cut. |
 | Championship | Collect points in a 29-circuit solo series in one session. |
 
 Select 1, 2, 4 or 8 laps, dry conditions or rain, daylight, golden hour or night. Each route also supports reversed and mirrored layouts. Patrol liveries are fixed. The host's event decides which side everyone drives for.
 
 ## Track gallery
 
-Captured in the Windows build with the standard chase camera. Click any view to see the full image.
+These views of the original nine circuits and the vehicle gallery were captured in Build 6. Click any image to see it at full size.
 
 | Lumen Bay | Copperpine | Ember Cut |
 | --- | --- | --- |
@@ -146,27 +127,11 @@ Captured in the Windows build with the standard chase camera. Click any view to 
 
 ### World tour
 
-Each of the 20 new courses has an original route inspired by its location. These are fictional layouts with selected landmarks. Scripted flying laps across all 29 tracks ranged from 66.5 to 133.9 seconds. Expect some variation by car, driving style and conditions.
+These original courses draw on the geography of each area. Each white dot marks the starting line. Compare the climbed sections and descents using the elevation traces, all on the same vertical scale. Lengths and height ranges are approximate. In testing, 1,073 scripted flying laps across all 29 circuits ranged from 66.5 to 133.9 seconds.
 
-| Paris | Rome | Giza, Egypt | London |
-| --- | --- | --- | --- |
-| ![Paris](shots/paris.jpg) | ![Rome](shots/rome.jpg) | ![Giza, Egypt](shots/giza.jpg) | ![London](shots/london.jpg) |
+![Paris through Rio de Janeiro, courses 10 to 19](shots/world-tour-01.svg)
 
-| Tokyo | Sydney | San Francisco | New York |
-| --- | --- | --- | --- |
-| ![Tokyo](shots/tokyo.jpg) | ![Sydney](shots/sydney.jpg) | ![San Francisco](shots/san-francisco.jpg) | ![New York](shots/new-york.jpg) |
-
-| Dubai | Rio de Janeiro | Cape Town | Barcelona |
-| --- | --- | --- | --- |
-| ![Dubai](shots/dubai.jpg) | ![Rio de Janeiro](shots/rio.jpg) | ![Cape Town](shots/cape-town.jpg) | ![Barcelona](shots/barcelona.jpg) |
-
-| Kyoto | Swiss Alps | Norway Fjords | Iceland |
-| --- | --- | --- | --- |
-| ![Kyoto](shots/kyoto.jpg) | ![Swiss Alps](shots/alps.jpg) | ![Norway Fjords](shots/fjords.jpg) | ![Iceland](shots/iceland.jpg) |
-
-| Santorini | Marrakech | Mexico City | Vancouver |
-| --- | --- | --- | --- |
-| ![Santorini](shots/santorini.jpg) | ![Marrakech](shots/marrakech.jpg) | ![Mexico City](shots/mexico-city.jpg) | ![Vancouver](shots/vancouver.jpg) |
+![Cape Town through Vancouver, courses 20 to 29](shots/world-tour-02.svg)
 
 ## Controls
 
@@ -191,4 +156,4 @@ Each of the 20 new courses has an original route inspired by its location. These
 
 Player preferences and personal bests are stored on the PC. The room service forwards the chosen driver name, car, settings, driving inputs and race state between connected clients. Use a nickname and share invitations only with the intended players. A room does not keep a permanent player database. The game contacts GitHub to check for updates. If the main game loop fails, the latest diagnostic is saved locally in `%LOCALAPPDATA%\MeridianRun\Profile\last-error.log`.
 
-Uninstall from **Windows Settings → Apps → Installed apps → Meridian Run**. The local profile remains available if you reinstall.
+To remove a portable copy, close it and delete its extracted folder. The profile stays on the PC. The older installer and its signed update feed remain available separately under [Build 6](https://github.com/DranakCorps-bot/meridian-run-releases/releases/tag/v1.0.6). The game checks that signed feed at launch. Portable ZIP releases are distributed separately.

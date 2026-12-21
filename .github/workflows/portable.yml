@@ -1,0 +1,52 @@
+name: Publish portable Windows ZIP
+on:
+  push:
+    branches: [main]
+    paths: ['portable/build.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: windows-release
+jobs:
+  portable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Confirm the archive and the single Windows game inside it
+        working-directory: portable
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$(cat build.txt)" =~ ^[1-9][0-9]*$ ]]
+          test "$(unzip -Z1 MeridianRun-Windows.zip)" = MeridianGame.exe
+          unzip -p MeridianRun-Windows.zip MeridianGame.exe > MeridianGame.exe
+          sha256sum --strict --check sums.sha256
+      - name: Publish the ZIP separately from the installed client feed
+        working-directory: portable
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          build=$(cat build.txt)
+          tag="portable-$build"
+          gh release create "$tag" --target "$GITHUB_SHA" --prerelease --latest=false --title "Meridian Run · Portable Windows Build $build" --notes-file Release.md MeridianRun-Windows.zip sums.sha256
+      - name: Verify anonymous downloads and the existing signed feed
+        working-directory: portable
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://github.com/$GITHUB_REPOSITORY"
+          tag="portable-$(cat build.txt)"
+          get() { curl -sSfL --retry 6 --retry-all-errors --retry-delay 3 "$1" -o "$2"; }
+          get "$base/releases/download/$tag/MeridianRun-Windows.zip" "$RUNNER_TEMP/public.zip"
+          cmp "$RUNNER_TEMP/public.zip" MeridianRun-Windows.zip
+          get "$base/raw/main/portable/MeridianRun-Windows.zip" "$RUNNER_TEMP/current.zip"
+          cmp "$RUNNER_TEMP/current.zip" MeridianRun-Windows.zip
+          echo 'PASS both public ZIP downloads match the tested archive'
+          get "$base/releases/latest/download/MeridianRun.update" "$RUNNER_TEMP/manifest"
+          cmp "$RUNNER_TEMP/manifest" ../windows/MeridianRun.update
+          echo 'PASS existing signed update feed unchanged'
