@@ -2,15 +2,23 @@
 
 **[Download MeridianRun-Windows.zip](https://github.com/DranakCorps-bot/meridian-run-releases/raw/main/portable/MeridianRun-Windows.zip)** · [Portable release notes](portable/Release.md) · [Checksums](portable/sums.sha256)
 
-Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Build 8 includes **37 racers and 3 patrol cars**, 9 original circuits and 20 Grand Prix adaptations, plus 20 paint presets and a custom color picker. Play solo or invite up to three friends on separate PCs.
+Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Build 9 includes **37 racers and 3 patrol cars**, 9 original circuits and 20 Grand Prix adaptations, plus 20 paint presets and a custom color picker. Play solo or invite up to three friends on separate PCs.
 
-**Extract the ZIP first.** Open **MeridianGame.exe** from the extracted folder. Look for **BUILD 008** in the upper-right corner. For multiplayer, everyone should use a copy of this same ZIP. A previous installer shortcut can still open an older build.
+**Extract the ZIP first.** Open **MeridianGame.exe** from the extracted folder. Look for **BUILD 009** in the upper-right corner. For multiplayer, everyone should use a copy of this same ZIP. A previous installer shortcut can still open an older build.
 
-## Build 8
+## Build 9
+
+**Bumper contact.** Light taps and scrapes give a brief sideways push. Clipping a rear wheel with enough sideways speed can still turn the other car around. A square hit usually transfers speed with little rotation. If the rear steps out, lift and steer against the slide.
+
+**Rival drivers.** Rivals take time to react after contact. They lift and countersteer using the same controls and tyre grip as you. A broadside slide costs speed, and a driver who misses a turn can end up on the grass.
+
+**Roads.** Four original courses have a second paved route in races and Explore. Forks give you more room to enter from either direction and to steer back before the roads split. Grip follows the surface under your car.
+
+## Racing and controls
 
 **[Tournament](#tournament)** is on the main menu. Race through all 29 tracks with a seeded starting grid, persistent solo standings and round history. Choose Tournament in multiplayer race setup to run a series with friends.
 
-**Steering** now holds your heading when you release the keys or center the stick. Even a gentle curve needs input. Steer into the bend, ease off as the road straightens, and use a brief opposite input to settle a lane change. The chase camera follows the car's heading. Rivals steer through the same physics.
+**Steering** holds your heading when you release the keys or center the stick. Even a gentle curve needs input. Steer into the bend, ease off as the road straightens, and use a brief opposite input to settle a lane change. The chase camera follows the car's heading. Rivals steer through the same physics.
 
 **Turn around on any course.** Slow to a roll below 35 mph (56 km/h), then hold **Space + left or right** or **X + left stick** toward the open side of the road. Leave room for the car to swing around. Use the accelerator to drive back along the course. **R / RB** points you down the course again. In races, driving the wrong way subtracts from your progress. Explore lets you travel either way without a warning. Side roads now accept entries from either direction, including later steering inputs.
 
