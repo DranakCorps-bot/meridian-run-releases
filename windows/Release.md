@@ -1,20 +1,21 @@
-## Race stability and revised cars
+**Already installed?** Close Meridian Run and open it again from the Start menu. Confirm **BUILD 005** on the home screen. Players joining the same race need matching builds.
 
-Close the game and open **Meridian Run** from the Windows Start menu. Look for **BUILD 004** in the upper right. The game automatically checks for updates on startup. Drivers in the same room need the same build.
+**New install** • [MeridianRun-Setup.exe](https://github.com/DranakCorps-bot/meridian-run-releases/releases/download/v1.0.5/MeridianRun-Setup.exe) for Windows 10/11 x64. The game checks signed update metadata. The installer has no Windows publisher certificate.
 
-For a new installation use [MeridianRun-Setup.exe](https://github.com/DranakCorps-bot/meridian-run-releases/releases/download/v1.0.4/MeridianRun-Setup.exe) on Windows 10 or 11 x64. The game verifies signed update metadata. Windows may show an unsigned publisher warning for setup.
+### Central Texas • experimental solo free drive
 
-- Fixed a crash where drawing the tachometer near the red zone could produce a Windows “Out of memory” error. All 2,501 targeted gauge tests passed. A scripted Jesko race completed two full laps at Breakwater in daylight rain.
-- Reduced temporary memory use when loading large tracks. If another error reaches the main loop, diagnostic details are saved locally in `%LOCALAPPDATA%\MeridianRun\Profile\last-error.log`.
-- Revised all 18 modern cars using real vehicle photos as references. Updated the bodywork, glass, lamps, wheels, brakes, cooling openings and rear details. The models remain original in-game approximations.
-- Press **F** or controller **X** in the garage for a full-screen view. Drag to rotate and tilt, and scroll to zoom. On a controller use the right stick and triggers. Press Esc or B to return.
+Start in **Highland Park**, **UT Austin** or **Round Rock**. Use M or View to open the map. Choose a landmark and press Enter or A to follow the cyan route. Hold the brake when stopped for reverse. R or RB recovers the car. Drag to look around or use the right stick.
 
-[View the 18-car gallery](https://github.com/DranakCorps-bot/meridian-run-releases/tree/v1.0.4#inspect-the-cars) · [Compare the old and new garage](https://github.com/DranakCorps-bot/meridian-run-releases/tree/v1.0.4#compare-the-cars)
+The street network uses U.S. Census Bureau 2025 TIGER/Line data from Travis and Williamson counties. Landmark models are approximations. Other scenery is generated, with flat terrain and simplified junctions. The map is intended for play only.
 
-![Koenigsegg Jesko in Build 4 inspection mode](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.4/shots/studio-jesko.jpg)
+### Race and garage
 
-![Rainy Breakwater race in Build 4](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.4/shots/jesko-wet.jpg)
+- Off-center impacts can spin cars. Braking, countersteering and tire grip affect the recovery. Bodywork dents and scuffs show where contact occurred. Press F or X while paused in solo play to inspect damage.
+- Each circuit has two marked gravel shortcuts with loose surfaces and staggered obstacles.
+- Select Easy, Normal, Hard or Expert opponents in race setup.
+- Drag the new hue and shade controls in Custom Paint. H opens hex entry.
+- Revised glazing, cabin geometry, road surfaces, vegetation and sky lighting.
 
-**Installer SHA-256**
+[Windows screenshots and controls](https://github.com/DranakCorps-bot/meridian-run-releases/tree/v1.0.5)
 
-`6e239fc03242ed694b339e9f3059db115ec40cda563d898b957210fb3a5dfe73`
+Setup SHA-256 • `6dedbb5e60f568a84c39b2f2c5db4a84da8063ff7fc9631f5ee304d087d6e33e`

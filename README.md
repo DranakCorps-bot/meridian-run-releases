@@ -2,13 +2,40 @@
 
 **[Download MeridianRun-Setup.exe for Windows](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest/download/MeridianRun-Setup.exe)** · [Release notes](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest)
 
-Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Build 4 includes **37 racers and 3 patrol cars**, 9 original circuits, 20 paint presets and custom RGB paint. Play solo or invite up to three friends on separate PCs.
+Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Explore Central Texas in free drive. Build 5 includes **37 racers and 3 patrol cars**, 9 original circuits, 20 paint presets and a custom color picker. Play solo or invite up to three friends on separate PCs.
 
 **Already installed?** Close the game and open **Meridian Run** from the Start menu. Builds 1 and 2 may show their former update window once while upgrading. From **BUILD 003** the game itself checks for newer signed builds every time you open it. It applies a new build and takes you to the main menu automatically. All drivers in a room need the same build.
 
-**Build 4 fixes a race crash** that could show “Out of memory” as the tachometer reached the red zone. It also revises all 18 modern cars and adds a full-screen inspection view.
+## Central Texas free drive
 
-![Jesko racing at Breakwater in the rain, captured in Build 4](shots/jesko-wet.jpg)
+Select **Central Texas** on the home screen. **Pflugerville** starts in Highland Park on Mammoth Cave Boulevard near Craters of the Moon Boulevard. Change the city for UT Austin near Speedway and 21st Street or Round Rock on West Main Street. Choose a car, light and weather, then select **Start drive**.
+
+- Press **M** or **View** to pause on the map. Choose a landmark with the arrows or D-pad. Use **Enter** or **A** to trace a cyan route, or click the landmark. Pick the same destination again to clear it. Distances on the list are straight-line measurements.
+- Use the mouse, **Q / E** and **Page Up / Page Down**, or the right stick to look around. Hold the brake at a stop to reverse. **R** or **RB** puts you back on the road. Pause to respawn or change city.
+- This experimental solo mode uses real road centerlines and names from the U.S. Census Bureau's [2025 TIGER/Line All Roads files](https://www.census.gov/cgi-bin/geo/shapefiles/index.php?year=2025&layergroup=Roads) for Travis and Williamson counties. The map is a cropped area around the three starts, stored offline. UT Tower, DKR Stadium, the Capitol, water towers and skyline buildings are modeled approximations. Homes, other buildings, trees, road widths and landscaping are generated. Streets are flat and bidirectional in the game. Interchanges, access restrictions, elevations and traffic are simplified or omitted. Use this map for play only.
+
+| Highland Park | UT Austin |
+| --- | --- |
+| ![Mammoth Cave Boulevard](shots/highland-park.jpg) | ![Looking towards the UT Tower](shots/ut-tower.jpg) |
+| **Round Rock** | **Route to campus** |
+| ![West Main Street](shots/round-rock.jpg) | ![Highland Park map with navigation](shots/map.jpg) |
+| **Austin** | **Campus** |
+| ![DKR Stadium](shots/dkr.jpg) | ![Speedway at 21st](shots/speedway.jpg) |
+
+## Race and garage changes
+
+- **Contact** uses vehicle mass, angle, closing speed and the point of impact. An off-center hit can break rear grip. Steer against the rotation to recover. Dents, chipped paint and transferred paint last for the drive. Damage is cosmetic. Pause a solo drive and press **F** or **X** to inspect the car.
+- **Shortcuts** appear twice per circuit. Watch the amber arrow and steer toward the **Gravel Entry** sign. Loose surfaces reduce grip and staggered barriers squeeze the route. The best line depends on the bend.
+- **AI difficulty** is in race setup. Choose Easy, Normal, Hard or Expert. Drivers change their corner entry, throttle, line, reaction time and willingness to take a shortcut. The host chooses the level for a room.
+- **Garage** has a live custom paint preview. Drag the hue strip and the shade panel below it. Press **H** to enter six hex digits. Use **Z / X** and arrows, or the controller bumpers and stick. Press **Enter** or **A** to apply. Patrol liveries stay fixed.
+
+| Rear-quarter collision | Spin recovery |
+| --- | --- |
+| ![Contact](shots/impact.jpg) | ![Rotation](shots/spin.jpg) |
+| **Close-up of the damage** | **Garage paint controls** |
+| ![Dented bumper with blue paint](shots/damage.jpg) | ![Paint shop](shots/paint.jpg) |
+| **Ember Cut turnoff** | **Inside the shortcut** |
+| ![Gravel entry](shots/shortcut.jpg) | ![Staggered gravel barriers](shots/gravel.jpg) |
 
 ## Garage
 
@@ -90,10 +117,10 @@ Captured in the Windows build with the standard chase camera. Click any view to 
 
 ## Compare the cars
 
-| Earlier garage | Build 4 garage |
+| Build 4 garage | Build 5 garage |
 | --- | --- |
-| ![Jesko in the previous release](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.3/shots/jesko.jpg) | ![Revised Jesko](shots/jesko.jpg) |
-| ![Model S in the previous release](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.3/shots/tesla-model-s.jpg) | ![Revised Model S](shots/tesla-model-s.jpg) |
+| ![Jesko in the previous release](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.4/shots/jesko.jpg) | ![Revised Jesko](shots/jesko.jpg) |
+| ![Model S in the previous release](https://raw.githubusercontent.com/DranakCorps-bot/meridian-run-releases/v1.0.4/shots/tesla-model-s.jpg) | ![Revised Model S](shots/tesla-model-s.jpg) |
 
 ## Controls
 
