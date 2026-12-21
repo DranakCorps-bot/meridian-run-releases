@@ -1,17 +1,23 @@
-**Windows 10/11 x64** · [MeridianRun-Windows.zip](https://github.com/DranakCorps-bot/meridian-run-releases/releases/download/portable-7/MeridianRun-Windows.zip)
+## Meridian Run for Windows x64
 
-Extract the ZIP in File Explorer, then open **MeridianGame.exe**. Look for **BUILD 007**. All players should use this same portable release. There is no installation step. The game does not have a Windows publisher certificate.
+Download **MeridianRun-Windows.zip**, choose **Extract All**, then open **MeridianGame.exe**. The menu should show **BUILD 008**. Everyone in a multiplayer room needs this build. The portable game is unsigned and is distributed separately from the older installer's update feed.
 
-**Just your friends.** From **Multiplayer → Race setup**, choose **Circuit race** or **Elimination**. Set **Opponents** to **Humans only**, select **Save event**, then **Host race**. With two to four players, nobody else fills the grid. Switch to **Same car** or **Mixed class** for a full field.
+**Tournament** runs all 29 circuits once, starting with the one you choose. After each race, the overall leader starts on pole and the rest of the field lines up in standings order. The results show each driver's starting position, finish, time, points earned, wins, total points and next seed. Use **Left / Right**, **LB / RB** or the progress bar to review previous rounds.
 
-In Elimination, two players race to the finish. Three players face a cut halfway through the race, then the final sprint. With four, the first cuts come at one third and two thirds of the race. Time trial always runs without AI. Escape and Intercept keep the cars needed for a chase.
+- **Solo** saves one tournament on this PC. Select **Tournament** from the main menu to start or resume. Leaving mid-race puts you back at the start of that round. You can change your garage car without changing a saved field. Starting a replacement asks for confirmation.
+- **Online** uses **Multiplayer → Race setup → Event → Tournament**. Choose **Humans only** to race just your friends. The host advances the same room to each next round. Online standings last for the session. A disconnected driver keeps past scores and receives zero in later rounds.
+- **Scoring** awards 12, 9, 7, 5, 4, 3, 2 and 1 point in finishing order. A DNF earns zero. Ties go to the driver with more wins, then more second places, then third places and so on. The latest finish and opening grid break any remaining tie.
 
-**Twenty redesigned World Tour courses.** Try the switchbacks above a Norwegian fjord, the cedar ravines of Kyoto or the long straights through the desert near Dubai. The route preview now includes an elevation profile. Tour times start fresh on the new layouts. Records on the original nine tracks carry over.
+[See the standings and starting grid](https://github.com/DranakCorps-bot/meridian-run-releases/tree/portable-8#tournament)
 
-**Explore** is still available for all 29 circuits. The experimental open-world mode has been retired.
+**Steering** now holds your heading when you release the keys or center the stick. Even a gentle curve needs input. Steer into the bend, ease off as the road straightens, and use a brief opposite input to settle a lane change. The chase camera follows the car's heading. Rivals steer through the same physics.
 
-[Compare all 20 routes and elevation profiles](https://github.com/DranakCorps-bot/meridian-run-releases/tree/portable-7#world-tour) · [Controls](https://github.com/DranakCorps-bot/meridian-run-releases/tree/portable-7#controls)
+**Turn around on any course.** Slow to a roll below 35 mph (56 km/h), then hold **Space + left or right** or **X + left stick** toward the open side of the road. Leave room for the car to swing around. Use the accelerator to drive back along the course. **R / RB** points you down the course again. In races, driving the wrong way subtracts from your progress. Explore lets you travel either way without a warning. Side roads now accept entries from either direction, including later steering inputs.
 
-ZIP SHA-256 · `bf3c98a7fc67d20aedae5194dafa7a2bf051d10211e6b4ee3db6a59a782a3f30`
+**Smarter rivals.** Drivers plan braking and corner entry together, read the next bend, leave room alongside other cars and commit to a passing lane. Easy takes earlier braking points. Normal carries more speed through bends and saves boost for exits. Hard looks farther ahead in traffic. Expert reacts sooner, makes finer steering corrections and can use smaller openings. All drivers use the same vehicle physics. The AI gets no bonus power, grip or boost, and its pace never scales with your lead.
 
-This portable release is separate from the older installer's signed update feed. Use the [current portable ZIP](https://github.com/DranakCorps-bot/meridian-run-releases/raw/main/portable/MeridianRun-Windows.zip) for future portable builds.
+**Grand Prix** replaces World Tour with 20 adaptations of real circuits. Open **Race** or **Explore**, highlight **Circuit** and press Enter or A. Select **Grand Prix 01** or **02** with Page Up / Page Down or LB / RB. The nine original circuits remain in **Originals**.
+
+Try the uphill first turn at COTA, the descent into Eau Rouge at Spa, both levels of Suzuka's figure eight, or Monaco's hairpin and waterfront tunnel. Kerbs, braking markers, grandstands and pit buildings reflect each venue. The pit complexes are scenery. Race distances and corner radii have been adjusted for arcade handling and the one-to-three-minute lap target. Elevations and buildings are approximations. Only the replacement circuits start fresh timing records.
+
+[Compare circuit maps and in-game screenshots](https://github.com/DranakCorps-bot/meridian-run-releases/tree/portable-8#grand-prix) · [Controls](https://github.com/DranakCorps-bot/meridian-run-releases/tree/portable-8#controls) · [Map attribution](https://github.com/DranakCorps-bot/meridian-run-releases/blob/portable-8/portable/CircuitMaps-LICENSE.txt)
