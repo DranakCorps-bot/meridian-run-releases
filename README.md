@@ -1,10 +1,10 @@
 # Meridian Run
 
-**[Download MeridianRun-Windows.zip](https://github.com/DranakCorps-bot/meridian-run-releases/raw/main/portable/MeridianRun-Windows.zip)** · [Portable release notes](portable/Release.md) · [Checksums](portable/sums.sha256)
+**[Install Meridian Run for Windows](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest/download/MeridianRun-Setup.exe)** · [Portable ZIP](https://github.com/DranakCorps-bot/meridian-run-releases/raw/main/portable/MeridianRun-Windows.zip) · [Release notes](https://github.com/DranakCorps-bot/meridian-run-releases/releases/tag/v1.0.9) · [Checksums](windows/sums.sha256)
 
 Race a '90s coupe through the autumn woods, take a modern hypercar across the headlands, or try an electric sedan on a rain-soaked bridge. Build 9 includes **37 racers and 3 patrol cars**, 9 original circuits and 20 Grand Prix adaptations, plus 20 paint presets and a custom color picker. Play solo or invite up to three friends on separate PCs.
 
-**Extract the ZIP first.** Open **MeridianGame.exe** from the extracted folder. Look for **BUILD 009** in the upper-right corner. For multiplayer, everyone should use a copy of this same ZIP. A previous installer shortcut can still open an older build.
+**Already playing?** Close the game and open it again while online. Look for **BUILD 009** in the upper-right corner. Both the Start menu shortcut and the extracted game from Builds 7 and 8 check for signed updates automatically. Everyone in a multiplayer room needs the same game version.
 
 ## Build 9
 
@@ -126,8 +126,8 @@ All 18 views below were captured from the Windows game in inspection mode. Selec
 
 Use Windows 10 or 11 x64, .NET Framework 4.8 and a graphics driver with OpenGL 3.3 or newer. A dedicated graphics card is recommended. This is an early playable build with procedurally generated 3D cars and scenery.
 
-1. Download the ZIP above. In File Explorer choose **Extract All** and open the resulting folder. The executable has no Windows publisher certificate.
-2. Run **MeridianGame.exe** directly. For a newer portable release, close the game and download the current ZIP from this page. Existing profile settings and personal bests live separately from the executable.
+1. Run **MeridianRun-Setup.exe** once and open **Meridian Run** from Start. For a portable copy, choose **Extract All** on the ZIP and open **MeridianGame.exe**. The game checks the update signature itself. Neither executable carries a Windows publisher certificate.
+2. Each time you launch, the game checks for a newer build and starts it when verified. You can play offline with your last working version. The portable copy stores updates separately, so the original file can still show its old version in File Explorer. Check the build on the home screen.
 3. Choose **Race** and then **Start engine** to drive. Visit **Garage** to choose a vehicle and **Controls & settings** to edit your driver name, volume or units.
 
 ## Play with friends
@@ -270,4 +270,4 @@ Track outlines adapted from [Tomislav Bacinger’s F1 Circuits](https://github.c
 
 Player preferences, solo tournament results and personal bests are stored on the PC. The room service forwards the chosen driver name, car, settings, driving inputs and race state between connected clients. Use a nickname and share invitations only with the intended players. A room does not keep a permanent player database. The game contacts GitHub to check for updates. If the main game loop fails, the latest diagnostic is saved locally in `%LOCALAPPDATA%\MeridianRun\Profile\last-error.log`.
 
-To remove a portable copy, close it and delete its extracted folder. The profile stays on the PC. The older installer and its signed update feed remain available separately under [Build 6](https://github.com/DranakCorps-bot/meridian-run-releases/releases/tag/v1.0.6). The game checks that signed feed at launch. Portable ZIP releases are distributed separately.
+To remove an installation, use Windows Settings under **Apps → Installed apps**. For a portable copy, close the game and delete the extracted folder. Your profile and records stay on the PC. Portable updates can also remain in `%LOCALAPPDATA%\MeridianRun\PortableUpdates`.

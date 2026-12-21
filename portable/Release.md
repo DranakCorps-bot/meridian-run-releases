@@ -1,6 +1,8 @@
 ## Meridian Run for Windows x64
 
-Download **MeridianRun-Windows.zip**, choose **Extract All**, then open **MeridianGame.exe**. Look for **BUILD 009**. Everyone in the same multiplayer room should run this version. The portable ZIP is unsigned. To upgrade from a previous portable release, download the new ZIP and extract it to a fresh folder. Your profile is saved separately.
+**Already on Build 7 or 8?** Close the game and open **MeridianGame.exe** again while online. The game verifies the signed update and starts **BUILD 009**. Check the number on the home screen. Your original file stays in place, and the updated copy is stored separately.
+
+**First time playing?** Choose **Extract All** on **MeridianRun-Windows.zip** and open **MeridianGame.exe**. You can also use the [Windows installer](https://github.com/DranakCorps-bot/meridian-run-releases/releases/latest/download/MeridianRun-Setup.exe). Both versions run the same game for multiplayer. The executables have no Windows publisher certificate.
 
 **Bumper contact.** Light taps and scrapes give a brief sideways push. Clipping a rear wheel with enough sideways speed can still turn the other car around. A square hit usually transfers speed with little rotation. If the rear steps out, lift and steer against the slide.
 
